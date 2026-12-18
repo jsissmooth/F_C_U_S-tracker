@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-17",
+  "date": "2026-12-18",
   "ticker": "FCUS",
   "holdings": [
     {
@@ -7,72 +7,72 @@
       "name": "Assurant Inc",
       "identifier": "04621X108",
       "quantity": 5039.0,
-      "price": 296.36,
-      "market_value": 1493358.04,
-      "pct_of_fund": 2.42
+      "price": 296.31,
+      "market_value": 1493106.09,
+      "pct_of_fund": 2.37
     },
     {
       "ticker": "APA",
       "name": "APA Corp",
       "identifier": "03743Q108",
       "quantity": 43815.0,
-      "price": 38.05,
-      "market_value": 1667160.75,
-      "pct_of_fund": 2.7
+      "price": 39.14,
+      "market_value": 1714919.1,
+      "pct_of_fund": 2.72
     },
     {
       "ticker": "CAH",
       "name": "Cardinal Health Inc",
       "identifier": "14149Y108",
       "quantity": 6076.0,
-      "price": 264.09,
-      "market_value": 1604610.84,
-      "pct_of_fund": 2.6
+      "price": 264.35,
+      "market_value": 1606190.6,
+      "pct_of_fund": 2.55
     },
     {
       "ticker": "CHYM",
       "name": "Chime Financial Inc",
       "identifier": "16935C109",
       "quantity": 61076.0,
-      "price": 33.84,
-      "market_value": 2066811.84,
-      "pct_of_fund": 3.35
+      "price": 34.21,
+      "market_value": 2089409.96,
+      "pct_of_fund": 3.32
     },
     {
       "ticker": "CRL",
       "name": "Charles River Laboratories International Inc",
       "identifier": "159864107",
       "quantity": 6092.0,
-      "price": 338.76,
-      "market_value": 2063725.92,
-      "pct_of_fund": 3.35
+      "price": 341.09,
+      "market_value": 2077920.28,
+      "pct_of_fund": 3.3
     },
     {
       "ticker": "DINO",
       "name": "HF Sinclair Corp",
       "identifier": "403949100",
       "quantity": 22632.0,
-      "price": 81.69,
-      "market_value": 1848808.08,
-      "pct_of_fund": 3.0
+      "price": 85.74,
+      "market_value": 1940467.68,
+      "pct_of_fund": 3.08
     },
     {
       "ticker": "EXEL",
       "name": "Exelixis Inc",
       "identifier": "30161Q104",
       "quantity": 23953.0,
-      "price": 67.67,
-      "market_value": 1620899.51,
-      "pct_of_fund": 2.63
+      "price": 68.0,
+      "market_value": 1628804.0,
+      "pct_of_fund": 2.59
     },
     {
       "ticker": "EXPD",
       "name": "Expeditors International of Washington Inc",
       "identifier": "302130109",
       "quantity": 10293.0,
-      "price": 196.49,
-      "market_value": 2022471.57,
-      "pct_of_fund": 3.28
+      "price": 199.37,
+      "market_value": 2052115.41,
+      "pct_of_fund": 3.26
     },
     {
       "ticker": "FGXXX",
@@ -81,186 +81,186 @@
       "quantity": 127636.14,
       "price": 100.0,
       "market_value": 127636.14,
-      "pct_of_fund": 0.21
+      "pct_of_fund": 0.2
     },
     {
       "ticker": "GKOS",
       "name": "Glaukos Corp",
       "identifier": "377322102",
       "quantity": 10340.0,
-      "price": 267.82,
-      "market_value": 2769258.8,
-      "pct_of_fund": 4.49
+      "price": 262.2,
+      "market_value": 2711148.0,
+      "pct_of_fund": 4.31
     },
     {
       "ticker": "KYMR",
       "name": "Kymera Therapeutics Inc",
       "identifier": "501575104",
       "quantity": 15700.0,
-      "price": 155.21,
-      "market_value": 2436797.0,
-      "pct_of_fund": 3.95
+      "price": 159.0,
+      "market_value": 2496300.0,
+      "pct_of_fund": 3.97
     },
     {
       "ticker": "LH",
       "name": "Labcorp Holdings Inc",
       "identifier": "504922105",
       "quantity": 4315.0,
-      "price": 379.7,
-      "market_value": 1638405.5,
-      "pct_of_fund": 2.66
+      "price": 381.89,
+      "market_value": 1647855.35,
+      "pct_of_fund": 2.62
     },
     {
       "ticker": "LLYVK",
       "name": "Liberty Live Holdings Inc",
       "identifier": "530909308",
       "quantity": 18683.0,
-      "price": 113.12,
-      "market_value": 2113420.96,
-      "pct_of_fund": 3.43
+      "price": 110.98,
+      "market_value": 2073439.34,
+      "pct_of_fund": 3.29
     },
     {
       "ticker": "LNG",
       "name": "Cheniere Energy Inc",
       "identifier": "16411R208",
       "quantity": 8569.0,
-      "price": 300.97,
-      "market_value": 2579011.93,
-      "pct_of_fund": 4.18
+      "price": 305.67,
+      "market_value": 2619286.23,
+      "pct_of_fund": 4.16
     },
     {
       "ticker": "MANH",
       "name": "Manhattan Associates Inc",
       "identifier": "562750109",
       "quantity": 6364.0,
-      "price": 233.81,
-      "market_value": 1487966.84,
-      "pct_of_fund": 2.41
+      "price": 232.94,
+      "market_value": 1482430.16,
+      "pct_of_fund": 2.35
     },
     {
       "ticker": "MCK",
       "name": "McKesson Corp",
       "identifier": "58155Q103",
       "quantity": 1540.0,
-      "price": 1036.58,
-      "market_value": 1596333.2,
-      "pct_of_fund": 2.59
+      "price": 1030.89,
+      "market_value": 1587570.6,
+      "pct_of_fund": 2.52
     },
     {
       "ticker": "MPC",
       "name": "Marathon Petroleum Corp",
       "identifier": "56585A102",
       "quantity": 7187.0,
-      "price": 340.47,
-      "market_value": 2446957.89,
-      "pct_of_fund": 3.97
+      "price": 353.0,
+      "market_value": 2537011.0,
+      "pct_of_fund": 4.03
     },
     {
       "ticker": "MRNA",
       "name": "Moderna Inc",
       "identifier": "60770K107",
       "quantity": 11507.0,
-      "price": 220.83,
-      "market_value": 2541090.81,
-      "pct_of_fund": 4.12
+      "price": 242.05,
+      "market_value": 2785269.35,
+      "pct_of_fund": 4.42
     },
     {
       "ticker": "OKTA",
       "name": "Okta Inc",
       "identifier": "679295105",
       "quantity": 10129.0,
-      "price": 209.54,
-      "market_value": 2122430.66,
-      "pct_of_fund": 3.44
+      "price": 212.77,
+      "market_value": 2155147.33,
+      "pct_of_fund": 3.42
     },
     {
       "ticker": "PAYC",
       "name": "Paycom Software Inc",
       "identifier": "70432V102",
       "quantity": 8840.0,
-      "price": 240.26,
-      "market_value": 2123898.4,
-      "pct_of_fund": 3.44
+      "price": 238.79,
+      "market_value": 2110903.6,
+      "pct_of_fund": 3.35
     },
     {
       "ticker": "PSX",
       "name": "Phillips 66",
       "identifier": "718546104",
       "quantity": 10908.0,
-      "price": 234.98,
-      "market_value": 2563161.84,
-      "pct_of_fund": 4.16
+      "price": 241.44,
+      "market_value": 2633627.52,
+      "pct_of_fund": 4.18
     },
     {
       "ticker": "REGN",
       "name": "Regeneron Pharmaceuticals Inc",
       "identifier": "75886F107",
       "quantity": 2803.0,
-      "price": 1022.52,
-      "market_value": 2866123.56,
-      "pct_of_fund": 4.65
+      "price": 1023.72,
+      "market_value": 2869487.16,
+      "pct_of_fund": 4.56
     },
     {
       "ticker": "RS",
       "name": "Reliance Inc",
       "identifier": "759509102",
       "quantity": 3787.0,
-      "price": 390.12,
-      "market_value": 1477384.44,
-      "pct_of_fund": 2.4
+      "price": 395.2,
+      "market_value": 1496622.4,
+      "pct_of_fund": 2.38
     },
     {
       "ticker": "RVMD",
       "name": "Revolution Medicines Inc",
       "identifier": "76155X100",
       "quantity": 8997.0,
-      "price": 175.5,
-      "market_value": 1578973.5,
-      "pct_of_fund": 2.56
+      "price": 181.52,
+      "market_value": 1633135.44,
+      "pct_of_fund": 2.59
     },
     {
       "ticker": "SN",
       "name": "SharkNinja Inc",
       "identifier": "G8068L108",
       "quantity": 11430.0,
-      "price": 242.65,
-      "market_value": 2773489.5,
-      "pct_of_fund": 4.5
+      "price": 248.44,
+      "market_value": 2839669.2,
+      "pct_of_fund": 4.51
     },
     {
       "ticker": "TEM",
       "name": "Tempus AI Inc",
       "identifier": "88023B103",
       "quantity": 26061.0,
-      "price": 58.37,
-      "market_value": 1521180.57,
-      "pct_of_fund": 2.47
+      "price": 65.79,
+      "market_value": 1714553.19,
+      "pct_of_fund": 2.72
     },
     {
       "ticker": "TGTX",
       "name": "TG Therapeutics Inc",
       "identifier": "88322Q108",
       "quantity": 39975.0,
-      "price": 62.91,
-      "market_value": 2514827.25,
-      "pct_of_fund": 4.08
+      "price": 65.55,
+      "market_value": 2620361.25,
+      "pct_of_fund": 4.16
     },
     {
       "ticker": "TRV",
       "name": "Travelers Cos Inc/The",
       "identifier": "89417E109",
       "quantity": 4014.0,
-      "price": 371.97,
-      "market_value": 1493087.58,
-      "pct_of_fund": 2.42
+      "price": 377.51,
+      "market_value": 1515325.14,
+      "pct_of_fund": 2.41
     },
     {
       "ticker": "U",
       "name": "Unity Software Inc",
       "identifier": "91332U101",
       "quantity": 51388.0,
-      "price": 46.43,
-      "market_value": 2385944.84,
+      "price": 47.37,
+      "market_value": 2434249.56,
       "pct_of_fund": 3.87
     },
     {
@@ -268,26 +268,26 @@
       "name": "Valero Energy Corp",
       "identifier": "91913Y100",
       "quantity": 5992.0,
-      "price": 333.48,
-      "market_value": 1998212.16,
-      "pct_of_fund": 3.24
+      "price": 347.49,
+      "market_value": 2082160.08,
+      "pct_of_fund": 3.31
     },
     {
       "ticker": "ZS",
       "name": "Zscaler Inc",
       "identifier": "98980G102",
       "quantity": 8101.0,
-      "price": 262.15,
-      "market_value": 2123677.15,
-      "pct_of_fund": 3.44
+      "price": 268.91,
+      "market_value": 2178439.91,
+      "pct_of_fund": 3.46
     },
     {
       "ticker": "Cash&Other",
       "name": "Cash & Other",
       "identifier": "Cash&Other",
-      "quantity": -4367.46,
+      "quantity": -8510.64,
       "price": 1.0,
-      "market_value": -4367.46,
+      "market_value": -8510.64,
       "pct_of_fund": -0.01
     }
   ]
